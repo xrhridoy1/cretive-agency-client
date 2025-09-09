@@ -1,38 +1,35 @@
-.App {
-  text-align: center;
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+.main-button {
+    @apply bg-zinc-900 py-2 text-slate-100 px-8 rounded font-medium transition hover:bg-zinc-700 hover:text-slate-50;
+}
+.green-button {
+    @apply bg-green-700 py-2 text-slate-100 px-8 rounded font-medium transition hover:bg-green-600 hover:text-slate-50;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+.main-nav a.active {
+    @apply border-b-4 border-green-400 transition;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+.d-nav a.active {
+    @apply text-green-500 transition;
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+.main-text-color {
+    @apply text-[#111430];
 }
 
-.App-link {
-  color: #61dafb;
+.brand-green-text {
+    @apply text-[#7AB259];
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+
+
+/* active dot */
+.react-multi-carousel-dot--active button {
+    background: #ffdb0e !important;
+
 }
